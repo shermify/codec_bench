@@ -1,0 +1,209 @@
+{
+    "status": "streaming",
+    "title": "The Final Hour (Remastered)",
+    "play_count": 0,
+    "upvote_count": 0,
+    "allow_comments": true,
+    "is_verified": false,
+    "id": "8caa79dc-b3f8-4cb7-bd1c-6fabebdf5584",
+    "entity_type": "song_schema",
+    "video_url": "",
+    "audio_url": "https://studio-api.prod.suno.com/api/forbidden",
+    "media_urls": [
+        {
+            "url": "https://audiopipe.suno.ai/?item_id=8caa79dc-b3f8-4cb7-bd1c-6fabebdf5584&format=webm&encoded=true",
+            "content_type": "webm-opus",
+            "delivery": "streaming",
+            "encoding": "1.0.0"
+        },
+        {
+            "url": "https://audiopipe.suno.ai/?item_id=8caa79dc-b3f8-4cb7-bd1c-6fabebdf5584&format=mp3&encoded=true",
+            "content_type": "mp3",
+            "delivery": "streaming",
+            "encoding": "1.0.0"
+        }
+    ],
+    "image_url": "https://cdn2.suno.ai/image_8caa79dc-b3f8-4cb7-bd1c-6fabebdf5584.jpeg",
+    "image_large_url": "https://cdn2.suno.ai/image_large_8caa79dc-b3f8-4cb7-bd1c-6fabebdf5584.jpeg",
+    "major_model_version": "v6",
+    "model_name": "chirp-halibut",
+    "metadata": {
+        "tags": "neoclassical metal, hard rock",
+        "prompt": "[Intro]\n\n[Verse 1]\nHour of our doom draws near\nAges have turned, the clock runs dry\nBrace yourself\nThe swallowing night\nLeave behind your pride and prayer\nStand upon the final wall\n\n[Verse 2]\nProphets of the grave\nCrave to watch the heavens fall\nKneeling as one, they plead\nLet holy flame consume it all\nStand upon the final wall\n\n[Pre-Chorus]\nCount all the tears that rained on stone\nCount all the hearts that broke in two\nCount all the dreams that drifted off\nCount all the nights we stared at doom\nCount all the prayers that climbed the sky\nCount all the souls who held their ground\nCount all the times we hit the earth\nCount all the times we rose once more\n\n[Guitar Solo - Shred Solo, Tempo Shift, Twin Harmonies]\n\n[Chorus]\nHave you ever pictured the final hour of the world?\nWho will stand beside you, holding on, in the final hour of the world?\nWho will claim your soul in the final hour of the world?\n\n[Bridge]\nHave you ever pictured\nThe final hour of the world?\nInto the final hour of the world\n\n[Guitar Solo - Fast Tapping Solo, Polyrhythmic Drums]\n\n[Verse 3]\nThere's a flame that rages in our veins\nFills our souls and guides us through the dark\nThere's a flame that rages in our veins\nLends us power to march on\n\n[Chorus]\nOh, there's a flame that rages in our veins\nSears our souls and drives us to the last\nThere's a flame that rages in our veins\n\n[Outro]\nHave you ever pictured the final hour of the world?",
+        "edited_clip_id": "ac3c9a43-d7ab-4429-9f44-636fd5922c64",
+        "type": "upsample",
+        "stream": false,
+        "can_publish_with_vocal": true,
+        "vox_render_mode": "strict",
+        "upsample_clip_id": "ac3c9a43-d7ab-4429-9f44-636fd5922c64",
+        "task": "upsample",
+        "can_remix": false,
+        "is_remix": true,
+        "priority": 10,
+        "has_stem": false,
+        "uses_latest_model": true,
+        "secondary_badges": [
+            {
+                "display_name": "REMASTER",
+                "light": {
+                    "text_color": "A3A3A3",
+                    "background_color": "00000000",
+                    "border_color": "00000000"
+                },
+                "dark": {
+                    "text_color": "A3A3A3",
+                    "background_color": "00000000",
+                    "border_color": "00000000"
+                }
+            }
+        ],
+        "variation_category": "subtle",
+        "style_profile": "clarity",
+        "is_mumble": false
+    },
+    "is_liked": false,
+    "user_id": "f400aee0-1c7c-4945-b5c4-757d8dbd5176",
+    "display_name": "plushie",
+    "handle": "tears4eden",
+    "is_handle_updated": true,
+    "avatar_image_url": "https://cdn2.suno.ai/044a1b9b-c8cb-45a5-b1a2-7fd459430569.jpeg",
+    "is_trashed": false,
+    "is_hidden": false,
+    "created_at": "2026-12-13T23:08:23.207Z",
+    "updated_at": "2026-12-13T23:08:23.207Z",
+    "is_public": false,
+    "is_persona_root": false,
+    "is_following_creator": false,
+    "project": {
+        "id": "4c89cf0c-fe03-45e0-9d42-54594860d0b0",
+        "name": "dfh",
+        "description": "",
+        "is_trashed": false,
+        "is_public": false
+    },
+    "albums": [],
+    "ownership": {
+        "ownership_reason": "subscribed"
+    },
+    "comment_count": 0,
+    "flag_count": 0,
+    "is_download_unlocked": false,
+    "is_contest_clip": false,
+    "has_hook": false,
+    "batch_index": 0,
+    "action_config": {
+        "actions": [
+            {
+                "action_type": "add_to_playlist",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "like_song",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "share_song",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "dislike_song",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "report_song",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "remove_from_playlist",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "play_next",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "add_to_queue",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "playback",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "delete_song",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "edit_song_details",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "create_hook",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "download_song",
+                "disabled": true,
+                "visible": true,
+                "action_override": {
+                    "type": "toast",
+                    "text": "You can download once your song's done generating."
+                }
+            },
+            {
+                "action_type": "open_in_studio",
+                "disabled": false,
+                "visible": true
+            },
+            {
+                "action_type": "remix_extend",
+                "disabled": true,
+                "visible": true,
+                "action_override": {
+                    "type": "toast",
+                    "text": "You can remix this song once it's done generating."
+                }
+            },
+            {
+                "action_type": "remix_cover",
+                "disabled": true,
+                "visible": true,
+                "action_override": {
+                    "type": "toast",
+                    "text": "You can remix this song once it's done generating."
+                }
+            },
+            {
+                "action_type": "remix_reuse_style",
+                "disabled": false,
+                "visible": true
+            }
+        ]
+    },
+    "clip_roots": {
+        "clips": [
+            {
+                "id": "ac3c9a43-d7ab-4429-9f44-636fd5922c64",
+                "title": "The Final Hour",
+                "image_url": "https://cdn2.suno.ai/image_ac3c9a43-d7ab-4429-9f44-636fd5922c64.jpeg",
+                "is_public": false,
+                "user_display_name": "plushie",
+                "user_handle": "tears4eden",
+                "user_avatar_image_url": "https://cdn2.suno.ai/044a1b9b-c8cb-45a5-b1a2-7fd459430569.jpeg"
+            }
+        ],
+        "clip_attribution_type": "remix"
+    }
+}

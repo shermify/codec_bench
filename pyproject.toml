@@ -1,0 +1,58 @@
+[project]
+name = "codec-bench"
+version = "0.1.0"
+description = "Critical neural audio codec forensics, music data-prep pipeline, and generative music training suite"
+readme = "README.md"
+authors = [
+    { name = "Daniel Sherman", email = "daniel@shermify.com" }
+]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "torch",
+    "torchaudio",
+    "flash-attn",
+    "triton>=3.9.0",
+    "nvidia-nccl-cu13>=2.32.0",
+    "nvidia-cudss-cu13>=0.8.0",
+    "nvidia-cusparselt-cu13>=0.10.0",
+    "torchcodec>=1.0.0",
+    "transformers>=5.27.0",
+    "diffusers>=0.43.0",
+    "huggingface-hub>=2.6.0",
+    "safetensors>=0.8.0",
+    "omegaconf>=2.4.0",
+    "einops>=0.8.2",
+    "rotary-embedding-torch>=0.9.0",
+    "av>=19.0.0",
+    "mutagen>=1.48.0",
+    "orjson>=3.13.0",
+    "pyarrow>=26.0.0",
+    "beat-this>=1.1.0",
+    "faster-whisper>=1.2.1",
+    "nvidia-cublas-cu12>=12.8.0",
+    "numpy>=2.5.0",
+    "scipy>=1.18.0",
+    "librosa>=1.0.0",
+    "soundfile>=0.14.0",
+    "soxr>=1.2.0",
+    "scikit-learn>=1.10.0",
+    "matplotlib>=3.11.0",
+    "jinja2>=3.1.6",
+    "requests>=2.34.0",
+    "psutil>=7.2.0",
+    "rich>=14.0.0",
+    "typer>=0.29.0",
+    "tqdm>=4.70.0",
+]
+
+[project.scripts]
+codec-bench = "codec_bench.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+torch = { path = "/home/daniel/Projects/build/wheels/torch-2.17.0a0+git16bfae6-cp314-cp314-linux_x86_64.whl" }
+torchaudio = { path = "/home/daniel/Projects/build/wheels/torchaudio-2.11.0a0+7840e7d-py3-none-linux_x86_64.whl" }
+flash-attn = { path = "/home/daniel/Projects/build/wheels/flash_attn-2.8.4-cp314-cp314-linux_x86_64.whl" }

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "voc_solo_clean",
+    "text": "single dry solo clean lead vocal with no backing harmonies or choir"
+  },
+  {
+    "id": "voc_clean_melodic",
+    "text": "gentle smooth clean melodic singing with no screaming or harsh distortion"
+  },
+  {
+    "id": "voc_heavy_loud",
+    "text": "loud aggressive powerful rock or metal vocal delivery with high intensity"
+  },
+  {
+    "id": "voc_male_lead",
+    "text": "clean male baritone or tenor lead singing voice"
+  },
+  {
+    "id": "voc_female_lead",
+    "text": "clean female soprano or alto lead singing voice"
+  },
+  {
+    "id": "voc_melodic_sung",
+    "text": "sustained melodic sung melody with long held vocal notes and no rapping"
+  },
+  {
+    "id": "voc_instrumental",
+    "text": "purely instrumental music with no vocals, singing, or speech"
+  },
+  {
+    "id": "inst_no_elec_gtr",
+    "text": "clean acoustic or electronic track with no distorted electric guitars"
+  },
+  {
+    "id": "inst_no_acoust_gtr",
+    "text": "heavy distorted electric rock or electronic synthesizer mix with no acoustic guitar"
+  },
+  {
+    "id": "inst_no_orch",
+    "text": "stripped-down rock band or electronic track with no orchestral strings, brass, or woodwinds"
+  },
+  {
+    "id": "inst_no_synth",
+    "text": "purely live organic band instruments with no synthesizers or electronic drum machines"
+  },
+  {
+    "id": "inst_no_drums",
+    "text": "drumless ambient or solo acoustic performance with no drum kit or percussion"
+  },
+  {
+    "id": "inst_no_keys",
+    "text": "guitar-driven rock band mix with no piano, electric piano, or organ"
+  },
+  {
+    "id": "inst_no_bass_lead",
+    "text": "trebly mid-focused acoustic track with no heavy 808 sub-bass or slap funk bass"
+  },
+  {
+    "id": "mood_calm_bright",
+    "text": "calm gentle peaceful cheerful upbeat lighthearted warm mood"
+  },
+  {
+    "id": "mood_dark_aggr",
+    "text": "aggressive dark ominous intense furious brooding heavy mood"
+  },
+  {
+    "id": "mood_sad_slow",
+    "text": "slow somber sad melancholic mournful quiet reflective mood"
+  },
+  {
+    "id": "mood_plain_casual",
+    "text": "plain understated casual everyday straightforward pop mood without cinematic drama"
+  }
+]

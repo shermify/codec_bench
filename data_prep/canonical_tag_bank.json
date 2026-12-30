@@ -1,0 +1,981 @@
+[
+  {
+    "axis": "vocal",
+    "text": "clean male lead vocals",
+    "desc": "Clear melodic male lead singing voice without harsh distortion",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      1,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "clean female lead vocals",
+    "desc": "Clear melodic female lead singing voice",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      3,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "raspy gritty rock vocals",
+    "desc": "Raw, throaty, slightly overdriven rock or blues singing delivery",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      1,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "harsh metal screams",
+    "desc": "Aggressive screamed, fry-screamed, or growled extreme metal vocal delivery",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      1,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "alternating clean and screamed vocals",
+    "desc": "Dynamic metalcore or post-hardcore vocals switching between harsh screams and melodic clean singing",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      1,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "soaring falsetto vocals",
+    "desc": "High airy falsetto or head-voice lead singing",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      2,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "operatic theatrical vocals",
+    "desc": "Powerful vibrato-rich operatic or dramatic theatrical singing",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      6,
+      0
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "intimate breathy vocals",
+    "desc": "Soft, close-mic, delicate breathy vocal performance",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      2,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "soulful belted vocals",
+    "desc": "Expressive high-power R&B, soul, or pop belting with runs",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      6,
+      0
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "rhythmic rap vocals",
+    "desc": "Percussive rhythmic rapping or hip-hop vocal flow",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "melodic autotuned vocals",
+    "desc": "Pitched, polished, modern pop or trap autotuned vocal delivery",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "spoken word narration",
+    "desc": "Spoken theatrical narration or recited monologue over music",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "shouted gang vocals",
+    "desc": "Anthemic group shouted chants or punk/rock gang backing vocals",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      0,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "lush vocal harmonies",
+    "desc": "Multi-part harmonized backing vocals or layered vocal stacks",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      0,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "call-and-response vocals",
+    "desc": "Hook phrases arranged as answering vocal lines between lead and backing singers",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      0,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "epic choir vocals",
+    "desc": "Large classical or cinematic choral ensemble singing",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      0,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "chopped vocal hooks",
+    "desc": "Rhythmically sliced, pitched, or repeated electronic vocal chop hooks",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      6,
+      0
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "male and female vocal duet",
+    "desc": "Male and female vocalists alternating or harmonizing together",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      0,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "deep baritone vocals",
+    "desc": "Rich low-register male baritone or bass singing voice",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      4,
+      6
+    ]
+  },
+  {
+    "axis": "vocal",
+    "text": "punk sneered vocals",
+    "desc": "Raw, urgent, defiant punk or alternative rock vocal delivery",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      6,
+      0
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "palm-muted guitar riffs",
+    "desc": "Tight percussive palm-muted distorted electric guitar chugs and riffs",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "drop-tuned heavy guitars",
+    "desc": "Low drop-tuned or extended-range 7/8-string heavy electric guitars",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "harmonized twin lead guitars",
+    "desc": "Dual electric guitars playing harmonized melodic leads or solos",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "shredding electric guitar solo",
+    "desc": "Fast technical electric guitar solo with bends and rapid alternate picking",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "open-chord rock guitars",
+    "desc": "Big ringing overdriven electric guitar power chords and strumming",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "clean electric guitar arpeggios",
+    "desc": "Crisp clean or chorus-tinged electric guitar arpeggios and chord voicings",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "funk rhythm guitar chops",
+    "desc": "Crisp percussive muted funk/disco electric guitar strums and wah chops",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "wah electric guitar",
+    "desc": "Expressive wah-pedal filtered electric guitar licks and rhythmic stabs",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "bluesy overdriven guitar licks",
+    "desc": "Warm tube-overdriven blues-rock guitar bends and expressive licks",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "slide or pedal steel guitar",
+    "desc": "Gliding bottleneck slide guitar or expressive country pedal steel guitar",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "reggae offbeat skank guitar",
+    "desc": "Crisp syncopated offbeat reggae or ska guitar and organ skank chords",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "fingerpicked acoustic guitar",
+    "desc": "Delicate fingerstyle acoustic steel-string or nylon guitar patterns",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      8,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "strummed acoustic guitar",
+    "desc": "Rhythmic strummed acoustic guitar accompaniment",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      8,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "banjo or mandolin picking",
+    "desc": "Bright plucked bluegrass, folk, or country banjo and mandolin lines",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "driving electric bass",
+    "desc": "Punchy picked or fingerstyle electric bass guitar anchoring the groove",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "slap funk bass",
+    "desc": "Percussive rhythmic slap and pop electric bass guitar",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      7,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "deep 808 sub-bass",
+    "desc": "Heavy sustained electronic 808 sub-bass hits and pitch slides",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "upright acoustic double bass",
+    "desc": "Warm plucked or bowed acoustic upright double bass",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      13,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "double-bass metal drums",
+    "desc": "Fast double-kick metal drumming, blast beats, and crashing cymbals",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "live acoustic rock drums",
+    "desc": "Punchy natural acoustic drum kit with crisp snare and cymbals",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "tom-heavy drum fills",
+    "desc": "Driving tribal or rock tom-centered drum patterns and fills",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "polyrhythmic complex drums",
+    "desc": "Intricate odd-meter or syncopated progressive drumming",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "electronic drum machine",
+    "desc": "Programmed electronic drums, crisp claps, and quantized hi-hat rolls",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "industrial mechanical percussion",
+    "desc": "Harsh distorted metallic industrial beats and mechanical drum hits",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "glitch electronic percussion",
+    "desc": "Chopped, stuttering, clicky IDM or glitch electronic percussion",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "four-on-the-floor club beat",
+    "desc": "Steady pulsing four-on-the-floor dance/house kick drum groove",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "jazz brushed swing drums",
+    "desc": "Swinging ride cymbal and subtle brushed snare jazz drumming",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "latin hand percussion",
+    "desc": "Congas, bongos, shakers, and acoustic hand-percussion grooves",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      11,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "cinematic orchestral percussion",
+    "desc": "Deep timpani, taiko, and dramatic orchestral drum hits",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "vintage analog synths",
+    "desc": "Warm analog synthesizer pads, chords, and retro synth basslines",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "soft ambient synth pads",
+    "desc": "Lush, sustained, atmospheric synthesizer pads and dreamy swells",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "arpeggiated synth leads",
+    "desc": "Pulsing sequenced synthesizer arpeggios and bright melodic synth hooks",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "acid resonant synth bass",
+    "desc": "Squelchy resonant filter-swept 303 or modular acid synth bassline",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "heavy distorted synth bass",
+    "desc": "Aggressive growling or saw-wave EDM/industrial distorted synth bass",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      10,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "turntable scratches and samples",
+    "desc": "Hip-hop vinyl scratching, chopped horn/soul samples, and boom-bap loops",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "grand acoustic piano",
+    "desc": "Expressive acoustic grand or upright piano chords and melodies",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      12,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "warm electric piano rhodes",
+    "desc": "Smooth Rhodes, Wurlitzer, or lush vintage electric piano chords",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      12,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "hammond organ or church organ",
+    "desc": "Rich sustained Hammond organ, rock organ, or Gothic pipe organ",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      12,
+      9
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "solo violin or fiddle",
+    "desc": "Expressive bowed solo violin, baroque strings, or folk fiddle",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "lush orchestral strings",
+    "desc": "Full orchestral violin, viola, and cello string section swells and ostinatos",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "deep cello and low strings",
+    "desc": "Resonant cello melodies and dark low-string drones",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "brass fanfare and horns",
+    "desc": "Bold trumpet, trombone, or French horn brass stabs and swells",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "expressive saxophone",
+    "desc": "Warm melodic jazz, soul, or rock saxophone leads",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "flute and orchestral woodwinds",
+    "desc": "Airy flute, clarinet, or classical woodwind ensemble passages",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "instrument",
+    "text": "harmonica blues leads",
+    "desc": "Expressive wailing blues, folk, or country harmonica melodies",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "aggressive and intense",
+    "desc": "Fierce, furious, high-aggression heavy energy",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      14,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "dark and brooding",
+    "desc": "Sinister, ominous, shadowy, moody atmosphere",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      14,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "sinister and menacing",
+    "desc": "Threatening, gritty, dangerous, ominous mood",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      14,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "epic and heroic",
+    "desc": "Grand, triumphant, cinematic, larger-than-life dramatic energy",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "anthemic and uplifting",
+    "desc": "Soaring, catchy, inspiring stadium-chorus energy",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      16,
+      15
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "euphoric and ecstatic",
+    "desc": "Peak-energy, exhilarating, hands-in-the-air festival euphoria",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "energetic and driving",
+    "desc": "Fast, urgent, propulsive high-momentum feel",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      16,
+      15
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "melancholic and emotional",
+    "desc": "Sad, bittersweet, yearning, deeply emotional mood",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      15,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "somber and mournful",
+    "desc": "Grief-stricken, solemn, heavy sorrowful emotional weight",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      15,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "nostalgic and warm",
+    "desc": "Warm, sentimental, retro throwback vibe",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      15,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "hopeful and inspiring",
+    "desc": "Optimistic, heartfelt, encouraging emotional lift",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "groovy and danceable",
+    "desc": "Infectious rhythmic pocket, funky, body-moving groove",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      16,
+      15
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "swaggering and confident",
+    "desc": "Cocky, bold, strutting hip-hop or rock-and-roll swagger",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "hypnotic and atmospheric",
+    "desc": "Mesmerizing, trance-like, immersive sonic texture",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "dreamy and ethereal",
+    "desc": "Floating, hazy, otherworldly, celestial dream-pop atmosphere",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "psychedelic and trippy",
+    "desc": "Swirling, mind-bending, kaleidoscopic psychedelic mood",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "calm and peaceful",
+    "desc": "Serene, gentle, relaxed, meditative calm",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      15,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "playful and upbeat",
+    "desc": "Bright, cheerful, fun, lighthearted energy",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      16,
+      15
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "rebellious and gritty",
+    "desc": "Defiant, raw, dirty attitude and punk/rock edge",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      14,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "intimate and tender",
+    "desc": "Vulnerable, warm, romantic, close personal mood",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      15,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "sensual and sultry",
+    "desc": "Smooth, seductive, late-night R&B or soulful intimacy",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "tense and suspenseful",
+    "desc": "Anxious, dramatic tension building toward release",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      14,
+      17
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "theatrical and dramatic",
+    "desc": "Flamboyant, operatic, storytelling dramatic flair",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  },
+  {
+    "axis": "mood",
+    "text": "laid-back and chill",
+    "desc": "Easygoing, unhurried, relaxed sun-drenched groove",
+    "source": "baseline",
+    "facets": [],
+    "foil_ids": [
+      17,
+      14
+    ]
+  }
+]
